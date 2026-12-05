@@ -1,0 +1,6 @@
+{
+  "name": "إدارة وتعبئة النماذج والتخطيط البيداغوجي | Formation Pro",
+  "description": "منظومة ذكية لإدارة وتعبئة النماذج والوثائق الإدارية الأصلية وقراءة المناهج واستعمال الزمن لأساتذة التكوين المهني.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
